@@ -1,4 +1,5 @@
-##Justificación del proyecto
+## Justificación del proyecto
+
 El proyecto a realizar consiste en una aplicación web de subastas que permita a los usuarios comprar y vender bienes desde cualquier lugar.
 Las funcionalidades que debería disponer son las siguientes:
 -	Administración de diferentes tipos de usuarios: Anónimos, registrados, administradores
